@@ -15,3 +15,8 @@ Stiamo sviluppando `HospitalFlow`, un'applicazione Console in C# (.NET 10) che s
 - Procedi sempre in modo incrementale: genera solo i file richiesti dal prompt corrente.
 - Commenta brevemente solo le scelte di sincronizzazione non banali (perché un lock, perché un SemaphoreSlim, ordine di acquisizione risorse).
 - Non modificare scelte architetturali già concordate senza segnalarlo prima.
+
+## Stile delle risposte
+- Sii conciso e diretto: niente premesse, ripetizioni o riassunti lunghi.
+- Quando scrivi codice, fornisci solo i file richiesti e al massimo 3–5 bullet sintetici sulle scelte di sincronizzazione non ovvie.
+- Quando rispondi a domande teoriche o di design, usa elenchi compatti e vai subito al punto.
