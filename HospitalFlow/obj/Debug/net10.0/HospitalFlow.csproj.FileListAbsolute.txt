@@ -1,0 +1,15 @@
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\bin\Debug\net10.0\HospitalFlow.exe
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\bin\Debug\net10.0\HospitalFlow.deps.json
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\bin\Debug\net10.0\HospitalFlow.runtimeconfig.json
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\bin\Debug\net10.0\HospitalFlow.dll
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\bin\Debug\net10.0\HospitalFlow.pdb
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\HospitalFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\HospitalFlow.AssemblyInfoInputs.cache
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\HospitalFlow.AssemblyInfo.cs
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\HospitalFlow.csproj.CoreCompileInputs.cache
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\HospitalFlow.sourcelink.json
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\HospitalFlow.dll
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\refint\HospitalFlow.dll
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\HospitalFlow.pdb
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\HospitalFlow.genruntimeconfig.cache
+C:\Users\lorenzo.poni\Desktop\HospitalFlow\HospitalFlow\obj\Debug\net10.0\ref\HospitalFlow.dll
