@@ -1,0 +1,1 @@
+Analizza questo file. La proposta progettuale scelta è Hospital Flow. Questa chat sarà esclusivamente utilizzata per analisi e decisioni, oltre a creare prompt da passare ad Antigravity che sarà l'agente utilizzato per il codice.
